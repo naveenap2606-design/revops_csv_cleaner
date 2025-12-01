@@ -1,0 +1,8 @@
+initial_rows,20
+invalid_emails_count,0
+rows_dropped_no_contact,0
+duplicates_removed,0
+final_rows,20
+phonenumbers_installed,True
+rapidfuzz_installed,True
+fuzzy_pairs_found,3

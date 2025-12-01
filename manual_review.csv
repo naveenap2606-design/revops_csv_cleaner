@@ -1,0 +1,4 @@
+group_root,members,max_score,name_candidates,email_candidates,phone_candidates,company_candidates,country_candidates
+0,"0,4",85,"[""ARJUN MEHTA"", ""KARAN PATEL""]","[""karanp@example.com"", ""arjun@example.com""]","[""+919876543210"", ""+919123456780""]","[""NextGen"", ""AlphaTech""]","[""India""]"
+2,"2,14",85,"[""HARSHIT MALHOTRA"", ""ROHIT VERMA""]","[""harshit.m@example.com"", ""rohit.v@example.com""]","[""+919988776655"", ""+919876001234""]","[""BizHive"", ""DealWave""]","[""USA""]"
+5,"5,7",87,"[""SNEHA RAO"", ""NEHA GUPTA""]","[""neha.g@example.com"", ""sneha.rao@example.com""]","[""+919123098765"", ""+449898989898""]","[""CloudSync"", ""LeadPoint""]","[""UK"", ""India""]"

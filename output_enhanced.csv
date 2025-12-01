@@ -1,0 +1,21 @@
+name,first_name,last_name,initials,email,email_domain,is_corporate,phone,company,country,first_name_title,last_name_title,is_free_email,__valid_email,lead_score,processed_at
+ARJUN MEHTA,ARJUN,MEHTA,AM,arjun@example.com,example.com,True,+919876543210,AlphaTech,India,Arjun,Mehta,False,True,100,2025-12-01T13:02:52Z
+PRIYA SINGH,PRIYA,SINGH,PS,priya.singh@example.com,example.com,True,+919998877665,FlowSoft,India,Priya,Singh,False,True,100,2025-12-01T13:02:52Z
+ROHIT VERMA,ROHIT,VERMA,RV,rohit.v@example.com,example.com,True,+919988776655,BizHive,USA,Rohit,Verma,False,True,100,2025-12-01T13:02:52Z
+AISHA KHAN,AISHA,KHAN,AK,aisha.khan@example.com,example.com,True,+919877001122,DataWorks,Canada,Aisha,Khan,False,True,100,2025-12-01T13:02:52Z
+KARAN PATEL,KARAN,PATEL,KP,karanp@example.com,example.com,True,+919123456780,NextGen,India,Karan,Patel,False,True,100,2025-12-01T13:02:52Z
+SNEHA RAO,SNEHA,RAO,SR,sneha.rao@example.com,example.com,True,+449898989898,CloudSync,UK,Sneha,Rao,False,True,100,2025-12-01T13:02:52Z
+VIKRAM SHAH,VIKRAM,SHAH,VS,vikram.shah@example.com,example.com,True,+919871234567,SalesPro,USA,Vikram,Shah,False,True,100,2025-12-01T13:02:52Z
+NEHA GUPTA,NEHA,GUPTA,NG,neha.g@example.com,example.com,True,+919123098765,LeadPoint,India,Neha,Gupta,False,True,100,2025-12-01T13:02:52Z
+GAURAV IYER,GAURAV,IYER,GI,gaurav.iyer@example.com,example.com,True,+919876501234,HubMetrics,Australia,Gaurav,Iyer,False,True,100,2025-12-01T13:02:52Z
+TANVI DESAI,TANVI,DESAI,TD,tanvi.desai@example.com,example.com,True,+919988007766,RevBoost,India,Tanvi,Desai,False,True,100,2025-12-01T13:02:52Z
+AMAN SURI,AMAN,SURI,AS,aman.suri@example.com,example.com,True,+919876123450,SaaSFlow,USA,Aman,Suri,False,True,100,2025-12-01T13:02:52Z
+RITIKA KAPOOR,RITIKA,KAPOOR,RK,ritika.k@example.com,example.com,True,+919999001122,PipelineX,Canada,Ritika,Kapoor,False,True,100,2025-12-01T13:02:52Z
+SOHAIL AHMED,SOHAIL,AHMED,SA,sohail.a@example.com,example.com,True,+919875432190,DataHive,UK,Sohail,Ahmed,False,True,100,2025-12-01T13:02:52Z
+DIVYA NAIR,DIVYA,NAIR,DN,divya.nair@example.com,example.com,True,+919887766554,MetaCRM,India,Divya,Nair,False,True,100,2025-12-01T13:02:52Z
+HARSHIT MALHOTRA,HARSHIT,MALHOTRA,HM,harshit.m@example.com,example.com,True,+919876001234,DealWave,USA,Harshit,Malhotra,False,True,100,2025-12-01T13:02:52Z
+SHRUTI JOSHI,SHRUTI,JOSHI,SJ,shruti.j@example.com,example.com,True,+919988665544,LeadCraft,India,Shruti,Joshi,False,True,100,2025-12-01T13:02:52Z
+ABHISHEK JAIN,ABHISHEK,JAIN,AJ,abhishek.j@example.com,example.com,True,+919871230099,InsightPro,UK,Abhishek,Jain,False,True,100,2025-12-01T13:02:52Z
+MEERA PILLAI,MEERA,PILLAI,MP,meera.p@example.com,example.com,True,+919998877001,ValueWorks,India,Meera,Pillai,False,True,100,2025-12-01T13:02:52Z
+KABIR SHARMA,KABIR,SHARMA,KS,kabir.sharma@example.com,example.com,True,+919877554433,Convertly,USA,Kabir,Sharma,False,True,100,2025-12-01T13:02:52Z
+ANANYA SEN,ANANYA,SEN,AS,ananya.sen@example.com,example.com,True,+919123901234,CoreCRM,India,Ananya,Sen,False,True,100,2025-12-01T13:02:52Z

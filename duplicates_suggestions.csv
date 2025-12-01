@@ -1,0 +1,4 @@
+idx_a,idx_b,name_a,name_b,email_a,email_b,phone_a,phone_b,score,reason
+0,4,ARJUN MEHTA,KARAN PATEL,arjun@example.com,karanp@example.com,+919876543210,+919123456780,85,similar
+2,14,ROHIT VERMA,HARSHIT MALHOTRA,rohit.v@example.com,harshit.m@example.com,+919988776655,+919876001234,85,similar
+5,7,SNEHA RAO,NEHA GUPTA,sneha.rao@example.com,neha.g@example.com,+449898989898,+919123098765,87,similar
